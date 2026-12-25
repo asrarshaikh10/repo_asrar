@@ -1,0 +1,6 @@
+patient_id,patient_name,procedure,cpt_code,email_id,mob_no
+PAT-00001,Grace Clark,Complete Blood Count (CBC) w/ Diff,85025,grace.clark1.updated@example.com,+1-888-555-9901
+PAT-00184,Chloe Johnson,Office Visit - New Patient (Low),99203,chloe.johnson184@example.com,(888) 555-9902
+PAT-00501,Samira Verma,Chest X-Ray (2 Views),71046,samira.verma501@example.com,+1-415-555-7701
+PAT-00502,Alex Rivera,MRI Brain w/ & w/o Contrast,70553,alex.rivera502@example.com,415.555.7702
+PAT-00503,Bad Record,UNKNOWN_PROC,9999X,bad..email@test,123

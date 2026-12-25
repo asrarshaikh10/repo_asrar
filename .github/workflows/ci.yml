@@ -1,0 +1,43 @@
+name: CI - Data Engineering Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: Syntax check & DQ unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install test dependencies
+        run: pip install pytest
+
+      - name: Compile-check pipeline scripts
+        run: python -m py_compile src/*.py
+
+      - name: Run unit tests
+        run: pytest -v
+
+  # Optional CD step: enable once you add DATABRICKS_HOST and DATABRICKS_TOKEN
+  # as GitHub repository secrets (Settings -> Secrets and variables -> Actions).
+  # deploy-dev:
+  #   name: Validate & deploy Databricks Asset Bundle
+  #   needs: test
+  #   if: github.ref == 'refs/heads/main'
+  #   runs-on: ubuntu-latest
+  #   env:
+  #     DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+  #     DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - uses: databricks/setup-cli@main
+  #     - run: databricks bundle validate
+  #     - run: databricks bundle deploy -t dev
