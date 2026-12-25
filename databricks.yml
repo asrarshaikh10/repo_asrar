@@ -1,0 +1,30 @@
+bundle:
+  name: databricks_medallion_healthcare
+
+targets:
+  dev:
+    mode: development
+    default: true
+    # Uses your authenticated CLI / VS Code Databricks profile automatically.
+
+resources:
+  jobs:
+    medallion_pipeline_job:
+      name: healthcare_medallion_pipeline
+      tasks:
+        - task_key: setup_unity_catalog
+          notebook_task:
+            notebook_path: ./src/00_setup.py
+
+        - task_key: bronze_ingest
+          depends_on:
+            - task_key: setup_unity_catalog
+          notebook_task:
+            notebook_path: ./src/01_bronze_ingest.py
+
+        - task_key: silver_transform
+          depends_on:
+            - task_key: bronze_ingest
+          notebook_task:
+            notebook_path: ./src/02_silver_transform.py
+          # No cluster key -> runs automatically on Serverless compute

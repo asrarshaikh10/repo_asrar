@@ -1,0 +1,501 @@
+patient_id,patient_name,procedure,cpt_code,email_id,mob_no
+PAT-00001,Grace Clark,Complete Blood Count (CBC) w/ Diff,85025,grace.clark1@example.com,+1-813-555-3929
+PAT-00184,Chloe Johnson,Office Visit - New Patient (Low),99203,chloe.johnson184@example.com,+1-429-555-5052
+N/A,Tara Jackson,Rapid Strep A Test,87880,tara.jackson430@example.com,+1-320-555-8340
+PAT-00138,Vikram Scott,Colonoscopy - Diagnostic,45378,vikram.scott138@example.com,+1-423-555-6703
+PAT-00155,Aisha King,Abdominal Ultrasound Complete,76700,aisha.king155@example.com,+1-468-555-3333
+PAT-00360,Ethan Thompson,Office Visit - Established Patient (Low),99213,,+1-711-555-2716
+PAT-00249,Isaac Adams,Emergency Dept Visit (Moderate),99283,isaac.adams249@example.com,+1-338-555-2119
+PAT-00057,Mateo Mehta,Emergency Dept Visit (Moderate),99283,mateo.mehta57@example.com,+1-696-555-3815
+PAT-00158,Priya Gupta,Office Visit - Established Patient (Low),99213,priya.gupta158@example.com,242 555 9469
+PAT-00023,Nora Thomas,Collection of Venous Blood,36415,nora.thomas23@example.com,na
+PAT-00385,Elena Moore,Office Visit - New Patient (Low),99203,elena.moore385@example.com,+1-303-555-3220
+PAT-00205,Riya Smith,Complete Blood Count (CBC) w/ Diff,9921A,riya.smith205@example.com,+1-609-555-5626
+PAT-00435,Riya White,Abdominal Ultrasound Complete,76700,riya.white435@example.com,+1-295-555-1863
+PAT-00175,  MATEO WILSON  ,Office Visit - Established Patient (Low),99213,mateo.wilson175@example.com,+1-363-555-9660
+PAT-00300,Ananya Anderson,Electrocardiogram (ECG) Complete,93000,ananya.anderson300@example.com,+1-932-555-8785
+PAT-00335,Noah Adams,Office Visit - Established Patient (Moderate),99214,noah.adams335@example.com,+1-878-555-7524
+PAT-00046,Diya Miller,Chest X-Ray (2 Views),71046,diya.miller46@example.com,+1-657-555-7373
+PAT-00380,Noah Allen,Immunization Administration,90471,noah.allen380@example.com,+1-394-555-6727
+PAT-00120,Ethan Harris,Electrocardiogram (ECG) Complete,93000,ethan.harris120@example.com,+1-969-555-7858
+PAT-00252,Maya Verma,Immunization Administration,90471,maya.verma252@example.com,+1-390-555-6918
+PAT-00321,Zara Adams,  office visit - established patient (low) ,99213,zara.adams321@example.com,+1-365-555-1651
+NULL,Lucas Das,Collection of Venous Blood,36415,lucas.das216@example.com,+1-775-555-7497
+NULL,Riya Green,Therapeutic Exercise (15 min),97110,riya.green289@example.com,+1-232-555-4242
+PAT-00042,Arjun Sharma,Emergency Dept Visit (Moderate),99283,arjun.sharma42@example.com,+1-514-555-2238
+PAT-00468,Henry Reddy,Office Visit - Established Patient (Low),99213,henry.reddy468@example.com,+1-867-555-4461
+PAT-00290,Julian Das,Immunization Administration,90471,julian.das290@example.com,+1-964-555-3197
+PAT-00439,sofia   wright,Chest X-Ray (2 Views),71046,sofia.wright439@example.com,+1-285-555-6911
+PAT-00059,Aisha Wilson,Colonoscopy - Diagnostic,45378,aisha.wilson59@example.com,+1-868-555-9764
+PAT-00388,Aisha Nair,Knee Arthroscopy w/ Meniscectomy,29881,aisha.nair388_at_example.com,+1-510-555-6315
+PAT-00065,Zara Nair,Therapeutic Exercise (15 min),97110,zara.nair65@example.com,+1-858-555-9540
+PAT-00061,Samuel Khan,Office Visit - Established Patient (Moderate),99214,samuel.khan61@example.com,+1-977-555-9400
+PAT-00007,Owen Thompson,Office Visit - New Patient (Low),99203,owen.thompson7@example..com,+1-933-555-9662
+PAT-425,Layla Young,Electrocardiogram (ECG) Complete,93000,layla.young426@example.com,+1-938-555-1591
+PAT-00232,Priya Davis,Office Visit - Established Patient (Low),99213,priya.davis232@example.com,+1-454-555-2435
+PAT-00432,Samuel Patel,Chest X-Ray (2 Views),71046,samuel.patel432@example.com,+1-915-555-1811
+PAT-00223,Sofia Reddy,Collection of Venous Blood,36415,sofia.reddy223@example.com,+1-641-555-2851
+PAT-00312,Ethan Smith,Abdominal Ultrasound Complete,76700,ethan.smith312@example.com,+1-560-555-7569
+PAT-00060,Priya Lopez,Chest X-Ray (2 Views),71046,priya.lopez60@example.com,+1-340-555-3460
+PAT-00036,Aarav Gupta,MRI Brain w/ & w/o Contrast,70553,aarav.gupta36@example.com,+1-397-555-3812
+PAT-00363,Vikram Clark,CT Abdomen and Pelvis w/ Contrast,74177,vikram.clark363@example.com,+1-661-555-8152
+PAT-00004,Priya Rao,Therapeutic Exercise (15 min),97110,priya.rao4_at_example.com,+1-404-555-7908
+PAT-00148,Priya Young,Immunization Administration,NULL,priya.young148@example.com,+1-639-555-9914
+PAT-00096,Henry Clark,Chest X-Ray (2 Views),71046,NULL,+1-913-555-5998
+PAT-00463,Caleb Lopez,Electrocardiogram (ECG) Complete,93000,caleb.lopez463@example.com,+1-770-555-8271
+PAT-00453,Arjun Lewis,Therapeutic Exercise (15 min),71046,arjun.lewis453@example.com,+1-495-555-9273
+PAT-00076,Grace Joshi,Hemoglobin A1c Test,83036,grace.joshi76@example.com,+1-932-555-4732
+PAT-00470,Leo Hall,Hemoglobin A1c Test,83036,  LEO.HALL470@EXAMPLE.COM ,+1-391-555-3040
+PAT-00274,Tara Nair,Complete Blood Count (CBC) w/ Diff,85025,tara.nair274@example.com,+1-782-555-8003
+PAT-00142,Kavya Scott,MRI Brain w/ & w/o Contrast,00000,kavya.scott142@example.com,+1-221-555-1268
+PAT-00099,Rohan Sharma,Colonoscopy - Diagnostic,45378,rohan.sharma99@example.com,+1-525-555-7148
+PAT-00245,Chloe Wright,UNKNOWN_PROC,76700,chloe.wright245@example.com,+1-218-555-8220
+PAT-00039,Arjun Patel,Hemoglobin A1c Test,83036,arjun.patel39@example.com,+1-517-555-3742
+PAT-00082,Isaac Lewis,Rapid Strep A Test,87880,isaac.lewis82@example.com,NULL
+PAT-00195,Sana Mehta,Emergency Dept Visit (Moderate),99283,none,+1-553-555-9025
+PAT-00295,Liam Wright,CT Abdomen and Pelvis w/ Contrast,74177,liam.wright295@example.com,803 555 6746
+PAT-00283,Nora Wright,Abdominal Ultrasound Complete,76700,nora.wright283@example.com,+1-221-555-8245
+PAT-00337,David Reddy,Colonoscopy - Diagnostic,45378,david.reddy337@example.com,+1-652-555-7680
+PAT-00318,Leo King,Collection of Venous Blood,36415,leo.king318@example.com,+1-640-555-2170
+PAT-00377,Lucas Gupta,  office visit - established patient (low) ,99213,lucas.gupta377@example.com,+1-657-555-8778
+PAT-00445,Kabir Wright,Comprehensive Metabolic Panel,80053,kabir.wright445@example.com,570 555 5052
+PAT-00012,Lucas Anderson,Electrocardiogram (ECG) Complete,93000,lucas.anderson12@example.com,+1-965-555-8237
+PAT-00351,Nisha Jackson,CT Abdomen and Pelvis w/ Contrast,74177,nisha.jackson351@example.com,+1-795-555-7446
+PAT-00165,David Thomas,Chest X-Ray (2 Views),71046,david.thomas165@example.com,+1-855-555-8068
+PAT-00362,Henry Johnson,Immunization Administration,90471,henry.johnson362@example.com,+1-389-555-8874
+PAT-00422,Daniel Joshi,CT Abdomen and Pelvis w/ Contrast,74177,daniel.joshi422@example.com,7465555803
+PAT-00253,David Garcia,Office Visit - New Patient (Low),99203,david.garcia253@example.com,+1-814-555-4240
+PAT-00228,Caleb Thomas,MRI Brain w/ & w/o Contrast,70553,caleb.thomas228@example.com,+1-731-555-1613
+PAT-00127,Ananya Mehta,CT Abdomen and Pelvis w/ Contrast,74177,-,+1-722-555-3109
+PAT-00098,Maya Gupta,UNKNOWN_PROC,80053,maya.gupta98@example.com,+1-344-555-2283
+PAT-00247,Kavya Hall,Chest X-Ray (2 Views),71046,kavya.hall247@example.com,+1-555-ABC-1234
+PAT-00159,Vikram Johnson,Therapeutic Exercise (15 min),97110,N/A,+1-508-555-4959
+PAT-00052,Diya Patel,Abdominal Ultrasound Complete,76700,diya.patel52@example.com,+1-481-555-1196
+PAT-00340,Henry Iyer,Hemoglobin A1c Test,83036,henry.iyer340@example.com,+1-425-555-8976
+PAT-00200,Sofia Smith,Complete Blood Count (CBC) w/ Diff,85025,sofia.smith200@example.com,+1-239-555-4154
+PAT-00264,Samuel Moore,Complete Blood Count (CBC) w/ Diff,85025,samuel.moore264@example.com,+1-359-555-1397
+PAT-00405,Priya Allen,Complete Blood Count (CBC) w/ Diff,85025,priya.allen405@example.com,call-me
+PAT-00166,,Abdominal Ultrasound Complete,76700,elena.miller166@example.com,+1-668-555-5727
+PAT-00194,Tara Allen,Emergency Dept Visit (Moderate),99283,tara.allen194@example.com,+1-695-555-1548
+PAT-00178,Oliver Patel,Chest X-Ray (2 Views),71046,oliver.patel178@example.com,+1-760-555-8596
+PAT-00255,Vikram Gupta,Rapid Strep A Test,87880,vikram.gupta255@example.com,+1-372-555-6625
+PAT-00414,Tara Gupta,Office Visit - Established Patient (Moderate),99214,,+1-551-555-2250
+PAT-00143,David Baker,Colonoscopy - Diagnostic,45378,david.baker143@example.com,+1-356-555-3102
+PAT-00203,Henry Moore,Colonoscopy - Diagnostic,45378,henry.moore203@example.com,668.555.7511
+PAT-00145,Aisha Verma,Colonoscopy - Diagnostic,45378,aisha.verma145@example.com,+1-377-555-6388
+PAT-00358,Grace Mehta,CT Abdomen and Pelvis w/ Contrast,,grace.mehta358@example.com,+1-495-555-7288
+PAT-00132,meera   allen,Emergency Dept Visit (Moderate),99283,meera.allen132@example.com,+1-285-555-1078
+PAT-00244,Noah Baker,Collection of Venous Blood,36415,noah.baker244@example.com,+1-282-555-4967
+PAT-00259,Daniel Allen#123,Electrocardiogram (ECG) Complete,93000,daniel.allen259@example.com,+1-420-555-5984
+PAT-00361,Henry Miller,Electrocardiogram (ECG) Complete,93000,henry.miller361@example.com,+1-643-555-8634
+PAT-00322,Noah Thomas,Colonoscopy - Diagnostic,45378,noah.thomas322@example.com,+1-723-555-8333
+PAT-00369,Rohan Harris,CT Abdomen and Pelvis w/ Contrast,74177,rohan.harris369@example.com,+1-873-555-7291
+PAT-00314,Noah Reddy,Office Visit - Established Patient (Moderate),99214,noah.reddy314@example.com,+1-493-555-2591
+PAT-00026,Grace Thompson,Immunization Administration,NULL,grace.thompson26@example.com,+1-595-555-7784
+PAT-00438,Daniel Hall,Office Visit - Established Patient (Low),71046,daniel.hall438@example.com,+1-399-555-9223
+PAT-00339,Hannah Clark,Rapid Strep A Test,87880,hannah.clark339@example.com,+1-991-555-5273
+PAT-00053,Riya Martin,Knee Arthroscopy w/ Meniscectomy,29881,riya.martin53@example.com,+1-467-555-3719
+PAT-00094,Elena White,Collection of Venous Blood,36415,elena.white94@example.com,+1-210-555-9688
+pat_277,Vikram Mehta,Abdominal Ultrasound Complete,76700,vikram.mehta278@example.com,+1-949-555-6410
+PAT-00150,Daniel Brown,Complete Blood Count (CBC) w/ Diff,85025,daniel.brown150@example.com,+1-996-555-6762
+PAT-00206,Layla Thompson,Electrocardiogram (ECG) Complete,93000,layla.thompson206@example.com,+1-924-555-8714
+PAT-00091,Daniel Martin,CT Abdomen and Pelvis w/ Contrast,74177,daniel.martin91@example.com,+1-707-555-4098
+PAT-00446,Tara Young,Hemoglobin A1c Test,83036,tara.young446@example.com,+1-877-555-1432
+PAT-00417,Oliver Walker,Therapeutic Exercise (15 min),97110,oliver.walker417@example.com,+1-784-555-4126
+PAT-00181,Isaac Lewis,Abdominal Ultrasound Complete,76700,isaac.lewis181@example.com,+1-884-555-3512
+PAT-00311,henry   green,Electrocardiogram (ECG) Complete,93000,henry.green311@example.com,+1-831-555-3314
+PAT-00229,Chloe Thompson,Rapid Strep A Test,87880,chloe.thompson229@example.com,+1-954-555-4362
+PAT-00374,Owen Johnson,CT Abdomen and Pelvis w/ Contrast,74177,owen.johnson374@example.com,(244) 555-9111
+PAT-00126,Isaac Jackson,ELECTROCARDIOGRAM (ECG) COMPLETE,93000,isaac.jackson126@example.com,+1-670-555-5640
+PAT-00304,Lucas Nair,Office Visit - Established Patient (Low),99213,lucas.nair304@example.com,+1-463-555-5574
+PAT-00156,Nisha Joshi,Hemoglobin A1c Test,83036,nisha.joshi156@example.com,+1-765-555-3102
+PAT-00456,Riya Anderson,Comprehensive Metabolic Panel,80053,riya.anderson456@example.com,+1-459-555-8062
+PAT-00124,Grace Miller,MRI Brain w/ & w/o Contrast,70553,grace.miller124@example.com,+1-812-555-8935
+PAT-00217,  OLIVER PATEL  ,CT Abdomen and Pelvis w/ Contrast,74177,oliver.patel217@example.com,+1-521-555-4123
+PAT-00034,Tara Davis,MRI Brain w/ & w/o Contrast,70553,tara.davis34@example.com,none
+PAT-00014,Liam Lopez,na,99213,liam.lopez14@example.com,+1-375-555-8761
+PAT-00316,Hannah King,Emergency Dept Visit (Moderate),99283,hannah.king316@example.com,+1-673-555-4652
+PAT-00467,Riya Das,Chest X-Ray (2 Views),71046,riya.das467@example.com,+1-534-555-5159
+PAT-00199,Lucas Thomas,Collection of Venous Blood,36415,lucas.thomas199@example.com,+1-220-555-6667
+PAT-00169,Lucas Verma,Colonoscopy - Diagnostic,45378,lucas.verma169@example.com,+1-914-555-3451
+PAT-00250,Noah Davis,Comprehensive Metabolic Panel,80053,noah.davis250@example.com,+1-740-555-3053
+PAT-00139,Lucas Smith,CT Abdomen and Pelvis w/ Contrast,74177,lucas.smith139@example.com,+1-912-555-4793
+PAT-00106,Zara White,Hemoglobin A1c Test,83036,zara.white106@example.com,+1-449-555-2055
+PAT-00388,Aisha Nair,Knee Arthroscopy w/ Meniscectomy,29881,aisha.nair388_at_example.com,+1-510-555-6315
+PAT-00092,Ethan Sharma,Office Visit - Established Patient (Moderate),99214,ethan.sharma92@example.com,+1-647-555-2018
+PAT-00428,Zara Harris,Office Visit - New Patient (Low),83036,zara.harris428@example.com,+1-560-555-5328
+PAT-00386,Rohan White,Complete Blood Count (CBC) w/ Diff,85025,rohan.white386@example.com,+1-899-555-4240
+NULL,Arjun Wright,Colonoscopy - Diagnostic,45378,arjun.wright357@example.com,+1-851-555-5813
+PAT-00043,Riya Smith,none,99214,riya.smith43@example.com,+1-626-555-5910
+PAT-00235,Rohan Adams#123,Office Visit - Established Patient (Moderate),99214,rohan.adams235@example.com,+1-638-555-3944
+PAT-00041,Mr. Sana Das!,Hemoglobin A1c Test,83036,sana.das41@example.com,+1-841-555-5710
+PAT-00047,Julian Das,Electrocardiogram (ECG) Complete,93000,julian.das47@example.com,+1-568-555-5098
+PAT-00114,Mr. Sana Iyer!,CT Abdomen and Pelvis w/ Contrast,74177,sana.iyer114@example.com,+1-809-555-2394
+PAT-00168,Liam Reddy,Immunization Administration,90471,liam.reddy168@example.com,+1-580-555-9163
+PAT-00186,Mateo Thompson,Office Visit - New Patient (Low),99203,mateo.thompson186@example.com,+1-388-555-1975
+PAT-00128,Isaac Thomas,Colonoscopy - Diagnostic,45378,isaac.thomas128@example.com,+1-816-555-9454
+PAT-00463,Caleb Lopez,Electrocardiogram (ECG) Complete,93000,caleb.lopez463@example.com,+1-770-555-8271
+PAT-00072,Nora Walker,Office Visit - New Patient (Low),99203,nora.walker72@example.com,none
+PAT-00320,Henry Scott,COLLECTION OF VENOUS BLOOD,36415,henry.scott320@example.com,+1-990-555-8947
+PAT-00137,Diya King,Office Visit - Established Patient (Moderate),99214,diya.king137@example.com,+1-653-555-5097
+PAT-00433,Henry Iyer,Electrocardiogram (ECG) Complete,99213,henry.iyer433@example.com,+1-312-555-5089
+PAT-00040,Isaac Hall,Complete Blood Count (CBC) w/ Diff,85025,isaac.hall40@example.com,+1-470-555-7829
+PAT-00029,Mateo Harris,Emergency Dept Visit (Moderate),99283,mateo.harris29@example.com,none
+PAT-00163,Aarav Hall,Complete Blood Count (CBC) w/ Diff,85025,aarav.hall163@example.com,+1-858-555-9596
+PAT-00074,Liam Clark,Collection of Venous Blood,36415,liam.clark74@example.com,N/A
+PAT-00424,Arjun Joshi,Therapeutic Exercise (15 min),97110,arjun.joshi424@example.com,+1-265-555-6152
+PAT-00104,Priya Moore,Therapeutic Exercise (15 min),97110,priya.moore104@example.com,+1-633-555-7157
+PAT-00454,Diya Verma,Therapeutic Exercise (15 min),97110,diya.verma454@example.com,+1-465-555-7831
+PAT-00173,Daniel Adams,MRI Brain w/ & w/o Contrast,70553,daniel.adams173@example.com,+1-690-555-1001
+PAT-00402,Lucas Sharma,MRI Brain w/ & w/o Contrast,70553,lucas.sharma402@example.com,+1-701-555-5190
+PAT-00093,Leo Mehta,Office Visit - Established Patient (Moderate),99214,leo.mehta93@example.com,+1-878-555-5798
+PAT-00224,David Khan,Abdominal Ultrasound Complete,76700,david.khan224@example.com,+1-380-555-1016
+PAT-00460,Layla Lewis,Knee Arthroscopy w/ Meniscectomy,29881,layla.lewis460@example.com,+1-462-555-6850
+PAT-00276,Nora Nair,Comprehensive Metabolic Panel,80053,nora.nair276@example.com,+1-716-555-2279
+PAT-00221,Ananya Garcia,Chest X-Ray (2 Views),71046,ananya.garcia221@example.com,+1-494-555-6798
+PAT-00003,Daniel Clark,Hemoglobin A1c Test,83036,daniel.clark3@example.com,999999999999999
+PAT-00415,Ananya Wright,Comprehensive Metabolic Panel,80053,ananya.wright415@example.com,+1-445-555-1193
+PAT-00340,Henry Iyer,Hemoglobin A1c Test,83036,henry.iyer340@example.com,+1-425-555-8976
+PAT-00352,Zara Brown,Emergency Dept Visit (Moderate),99283,zara.brown352@example.com,+1-671-555-3824
+PAT-00136,Leo Sharma,Complete Blood Count (CBC) w/ Diff,85025,leo.sharma136@example.com,+1-504-555-7627
+PAT-00021,Zara Nair,MRI Brain w/ & w/o Contrast,70553,zara.nair21@example.com,+1-378-555-3910
+PAT-00461,Lucas Mehta,Chest X-Ray (2 Views),71046,  LUCAS.MEHTA461@EXAMPLE.COM ,+1-748-555-7219
+PAT-00086,Meera Rao,Complete Blood Count (CBC) w/ Diff,85025,meera.rao86@example.com,+1-377-555-3205
+PAT-00336,Elena Thomas,Abdominal Ultrasound Complete,76700,elena.thomas336@example.com,+1-778-555-2436
+N/A,Hannah Scott,Office Visit - New Patient (Low),99203,hannah.scott213@example.com,+1-289-555-8893
+PAT-00071,Kabir Das,MRI Brain w/ & w/o Contrast,70553,kabir.das71@example.com,+1-497-555-3025
+PAT-00239,Arjun Smith,Hemoglobin A1c Test,83036,arjun.smith239@example.com,+1-764-555-6180
+PAT-00233,Zara Johnson,Office Visit - New Patient (Low),99203,zara.johnson233@example.com,+1-280-555-1311
+PAT-00272,Daniel Garcia,Electrocardiogram (ECG) Complete,93000,daniel.garcia272@example.com,+1-411-555-2420
+PAT-00174,Aisha Wilson,Office Visit - Established Patient (Low),99213,N/A,+1-919-555-5097
+PAT-00465,N/A,Hemoglobin A1c Test,83036,aisha.hall465@example.com,+1-787-555-8968
+PAT-00202,Aarav Wilson,Rapid Strep A Test,87880,aarav.wilson202@example.com,+1-470-555-8803
+PAT-00271,Liam Harris,Complete Blood Count (CBC) w/ Diff,85025,liam.harris271@example.com,+1-591-555-8573
+PAT-00442,VIKRAM KHAN,MRI Brain w/ & w/o Contrast,70553,vikram.khan442@example.com,5475559954
+PAT-00420,Maya Clark,Immunization Administration,90471,maya.clark420@example.com,+1-225-555-5954
+PAT-00079,Meera Patel,Office Visit - Established Patient (Low),99213,meera.patel79@example.com,NULL
+PAT-00256,Layla Reddy,Complete Blood Count (CBC) w/ Diff,85025,layla.reddy256@example.com,+1-884-555-5557
+PAT-00458,Aarav Miller,Therapeutic Exercise (15 min),97110,aarav.miller458@example.com,+1-436-555-7808
+PAT-00051,Aarav Lopez,CT Abdomen and Pelvis w/ Contrast,74177,aarav.lopez51@example.com,NULL
+PAT-00281,Sana Young,Collection of Venous Blood,36415,sana.young281@example.com,+1-582-555-7218
+PAT-00101,Maya Sharma,Electrocardiogram (ECG) Complete,93000,@example.com,+1-416-555-4639
+PAT-00080,Elena Harris,Office Visit - Established Patient (Moderate),99214,elena.harris80@example.com,+1-460-555-4002
+PAT-00282,Henry Johnson,Hemoglobin A1c Test,83036,henry.johnson282@example.com,(459) 555-4734
+PAT-00234,Amira Moore,NULL,45378,amira.moore234@example.com,+1-378-555-8292
+PAT-00412,Amira Scott,Office Visit - New Patient (Low),99203,amira.scott412@example.com,+1-335-555-2206
+PAT-00219,Oliver Baker,Office Visit - Established Patient (Low),99213,oliver.baker219@example.com,864 555 3813
+PAT-00419,Chloe Hall,Rapid Strep A Test,29881,chloe.hall419@example.com,+1-946-555-6176
+PAT-00238,Hannah Adams,Office Visit - Established Patient (Moderate),99214,hannah.adams238@example.com,4985555966
+PAT-00031,Priya Hall,Knee Arthroscopy w/ Meniscectomy,29881,priya.hall31@example.com,+1-462-555-2141
+PAT-00348,Maya Das,-,97110,maya.das348@example.com,+1-797-555-9903
+PAT-00131,Riya Khan,Office Visit - Established Patient (Low),99213,riya.khan131@example.com,+1-632-555-2448
+PAT-00172,vikram   khan,Immunization Administration,90471,vikram.khan172@example.com,+1-924-555-7757
+PAT-00109,Caleb Wright,Office Visit - Established Patient (Low),99213,caleb.wright109@example.com,+1-816-555-5291
+PAT-00333,Nisha Baker,Collection of Venous Blood,36415,nisha.baker333@example.com,+1-883-555-4830
+PAT-00167,David Sharma,Office Visit - Established Patient (Moderate),99214,david.sharma167@example.com,5245556224
+PAT-00440,Liam Reddy,Office Visit - New Patient (Low),99203,liam.reddy440@example.com,+1-630-555-1475
+PAT-00032,Isaac Verma,CT Abdomen and Pelvis w/ Contrast,74177,isaac.verma32@example.com,+1-688-555-9736
+PAT-00129,noah   thomas,Abdominal Ultrasound Complete,76700,noah.thomas129@example.com,+1-645-555-3368
+PAT-00406,Ananya Lopez,Comprehensive Metabolic Panel,80053,ananya.lopez406@example.com,+1-931-555-9785
+PAT-00243,Arjun Miller,Electrocardiogram (ECG) Complete,93000,arjun.miller243@example.com,+1-841-555-7981
+PAT-00293,Kabir Allen,Colonoscopy - Diagnostic,45378,kabir.allen293@example.com,+1-839-555-7401
+PAT-00095,Kabir Mehta,Colonoscopy - Diagnostic,45378,NULL,+1-316-555-3609
+PAT-00427,Ananya Smith,CT Abdomen and Pelvis w/ Contrast,74177,ananya.smith427@example.com,+1-445-555-7613
+PAT-00313,Liam Martin,MRI Brain w/ & w/o Contrast,70553,liam.martin313@example.com,+1-463-555-3428
+PAT-00394,Nisha Adams,Immunization Administration,INVALID,nisha.adams394@example.com,+1-819-555-8851
+PAT-00309,Meera King,Office Visit - Established Patient (Low),9921,meera.king309@example.com,+1-550-555-9542
+PAT-00375,Henry King,Collection of Venous Blood,36415,henry.king375@example.com,+1-801-555-2979
+PAT-00190,Leo White,Electrocardiogram (ECG) Complete,93000,leo.white190@example.com,+1-837-555-3349
+PAT-00077,Elena Wright,Knee Arthroscopy w/ Meniscectomy,29881,elena.wright77@example.com,+1-255-555-4476
+PAT-00308,LEO PATEL,Office Visit - Established Patient (Low),99213,leo.patel308@example.com,7605557697
+PAT-00379,Zara Garcia,Immunization Administration,90471,zara.garcia379@example.com,+1-475-555-3757
+PAT-00067,Nisha Green,Rapid Strep A Test,87880,nisha.green67@example.com,324 555 1309
+PAT-00220,Ananya Smith,MRI Brain w/ & w/o Contrast,70553,-,+1-562-555-8689
+PAT-00442,Vikram Khan,MRI Brain w/ & w/o Contrast,70553,vikram.khan442@example.com,+1-297-555-1806
+PAT-00364,Arjun Baker,Therapeutic Exercise (15 min),97110,arjun.baker364@example.com,+1-466-555-2930
+PAT-00275,  HANNAH BROWN  ,Office Visit - New Patient (Low),99203,hannah.brown275@example.com,+1-270-555-6430
+PAT-00100,nisha   scott,Chest X-Ray (2 Views),71046,nisha.scott100@example.com,+1-998-555-2213
+PAT-00455,Caleb Scott,CT Abdomen and Pelvis w/ Contrast,74177,caleb.scott455@example.com,+1-893-555-5182
+PAT-00015,Julian Khan,Knee Arthroscopy w/ Meniscectomy,29881,julian.khan15@example.com,+1-847-555-2409
+PAT-00382,Owen Clark,Office Visit - Established Patient (Moderate),99214,owen.clark382@example.com,+1-258-555-2882
+PAT-00413,Noah Adams,Chest X-Ray (2 Views),71046,noah.adams413@example.com,+1-531-555-6219
+PAT-00084,Vikram Rao,Office Visit - New Patient (Low),99203,@example.com,+1-578-555-9224
+PAT-00198,Samuel Patel,Emergency Dept Visit (Moderate),99283,samuel.patel198@example.com,+1-329-555-4093
+PAT-00350,Leo Iyer,Hemoglobin A1c Test,83036,leo.iyer350@example.com,+1-437-555-6035
+PAT-00236,Vikram Mehta,Hemoglobin A1c Test,83036,vikram.mehta236@example.com,+1-674-555-6253
+PAT-00431,Riya Rao,MRI Brain w/ & w/o Contrast,70553,riya.rao431@example.com,+1-417-555-7476
+PAT-00085,Oliver Thomas,Therapeutic Exercise (15 min),97110,oliver.thomas85@example..com,+1-413-555-2645
+PAT-00135,Elena Das,Complete Blood Count (CBC) w/ Diff,85025,elena.das135@example.com,+1-291-555-2827
+PAT-00035,Arjun Clark,CT Abdomen and Pelvis w/ Contrast,74177,arjun.clark35@example.com,+1-402-555-6658
+PAT-00285,Priya Hall,Knee Arthroscopy w/ Meniscectomy,29881,priya.hall285@example.com,+1-691-555-1302
+,Priya Young,CT Abdomen and Pelvis w/ Contrast,74177,priya.young8@example.com,+1-612-555-1698
+PAT-00242,Oliver Young,Emergency Dept Visit (Moderate),99283,oliver.young242@example.com,+1-971-555-3993
+PAT-00294,Oliver Sharma,Office Visit - New Patient (Low),99203,oliver.sharma294@example.com,+1-796-555-9401
+PAT-00279,Riya Walker,CT Abdomen and Pelvis w/ Contrast,74177,riya.walker279@example.com,+1-949-555-3798
+PAT-00334,Ethan Thompson,Office Visit - Established Patient (Moderate),99214,ethan.thompson334@example.com,+1-201-555-2344
+PAT-00115,Maya Garcia,Office Visit - New Patient (Low),99203,maya.garcia115@example.com,+1-849-555-3125
+PAT-00013,David Wilson,Hemoglobin A1c Test,83036,david.wilson13@example.com,+1-876-555-3883
+PAT-00390,Samuel Clark,Immunization Administration,90471,samuel.clark390@example.com,+1-598-555-4094
+PAT-00204,Kabir Sharma,Rapid Strep A Test,87880,kabir.sharma204@example.com,+1-307-555-3743
+PAT-00309,MEERA KING,Office Visit - Established Patient (Low),9921,meera.king309@example.com,7785553520
+PAT-00391,Zara Miller,MRI Brain w/ & w/o Contrast,70553,zara.miller391@example.com,+1-644-555-9641
+PAT-00324,Elena Mehta,Therapeutic Exercise (15 min),97110,elena.mehta324@example.com,(949) 555-8846
+PAT-00356,Layla Thompson,Collection of Venous Blood,36415,layla.thompson356@example.com,+1-317-555-2061
+PAT-00066,Aarav Thomas,Immunization Administration,90471,aarav.thomas66@example.com,+1-898-555-2588
+PAT-00208,Aarav Young,Office Visit - Established Patient (Low),99213,aarav.young208@example.com,+1-461-555-9780
+PAT-00354,Ananya Das,,76700,ananya.das354@example.com,+1-719-555-4533
+PAT-00250,NOAH DAVIS,Comprehensive Metabolic Panel,80053,noah.davis250@example.com,9055557561
+PAT-00192,Vikram Hall,Rapid Strep A Test,87880,vikram.hall192@example.com,+1-387-555-8448
+PAT-00306,Owen Harris,Emergency Dept Visit (Moderate),99283,owen.harris306@example.com,+1-728-555-9186
+PAT-00371,Meera Hall,Complete Blood Count (CBC) w/ Diff,85025,meera.hall371@example.com,+1-334-555-1984
+PAT-00209,David Khan,CT Abdomen and Pelvis w/ Contrast,74177,david.khan209@example.com,+1-310-555-1462
+PAT-00349,David Anderson,UNKNOWN_PROC,99214,david.anderson349@example.com,+1-309-555-1959
+PAT-00111,Kabir Iyer,Rapid Strep A Test,87880,kabir.iyer111@example.com,+1-636-555-6257
+PAT-00180,Elena Martin,Chest X-Ray (2 Views),71046,elena.martin180@example.com,+1-907-555-1790
+PAT-00395,,Office Visit - Established Patient (Low),99213,isaac.joshi395@example.com,+1-716-555-9592
+PAT-00133,Arjun Khan,Comprehensive Metabolic Panel,80053,arjun.khan133@example.com,+1-505-555-4140
+PAT-00328,Noah Martin,CT Abdomen and Pelvis w/ Contrast,74177,noah.martin328@example.com,+1-791-555-4197
+PAT-00401,Layla King,Knee Arthroscopy w/ Meniscectomy,29881,-,+1-443-555-3472
+PAT-00346,Zara Lewis,Electrocardiogram (ECG) Complete,93000,zara.lewis346@example.com,+1-600-555-2580
+PAT-00103,Aarav Walker,Emergency Dept Visit (Moderate),99283,aarav.walker103@example.com,+1-873-555-8140
+PAT-00444,Henry Mehta,Chest X-Ray (2 Views),71046,henry.mehta444@example.com,(800) 555-7512
+PAT-00397,-,CT Abdomen and Pelvis w/ Contrast,74177,liam.king397@example.com,+1-208-555-6194
+PAT-00019,Lucas Gupta,Therapeutic Exercise (15 min),97110,lucas.gupta19@example.com,+1-257-555-3145
+PAT-00324,Elena Mehta,Therapeutic Exercise (15 min),97110,elena.mehta324@example.com,(949) 555-8846
+PAT-00347,Sana Adams,Rapid Strep A Test,87880,sana.adams347@example.com,+1-437-555-1877
+PAT-00345,Meera Baker,Complete Blood Count (CBC) w/ Diff,85025,meera.baker345@example.com,+1-984-555-8351
+PAT-00210,Meera Moore,Office Visit - Established Patient (Low),99213,meera.moore210@example.com,547.555.7321
+PAT-00119,Lucas Verma,Electrocardiogram (ECG) Complete,INVALID,lucas.verma119@example.com,+1-922-555-7805
+PAT-00246,David Allen,  collection of venous blood ,36415,david.allen246@example.com,+1-961-555-5158
+PAT-00153,Riya Lopez,MRI Brain w/ & w/o Contrast,70553,riya.lopez153@example.com,+1-482-555-7681
+PAT-00177,Henry Lewis,Electrocardiogram (ECG) Complete,93000,henry.lewis177@example.com,+1-471-555-7136
+PAT-00286,Arjun Thomas,Office Visit - New Patient (Low),99203,arjun.thomas286@example.com,+1-454-555-9729
+PAT-00028,Layla Lewis,Rapid Strep A Test,87880,layla.lewis28@example..com,+1-435-555-6102
+PAT-00179,Sana White,Therapeutic Exercise (15 min),97110,sana.white179@example.com,+1-844-555-6218
+PAT-00222,Riya Jackson,Comprehensive Metabolic Panel,80053,  RIYA.JACKSON222@EXAMPLE.COM ,+1-522-555-4917
+PAT-00410,Caleb Thompson,  comprehensive metabolic panel ,80053,caleb.thompson410@example.com,+1-946-555-7817
+PAT-00083,Riya Thomas,CT Abdomen and Pelvis w/ Contrast,74177,riya.thomas83@example.com,+1-645-555-3164
+PAT-00050,Noah Scott,-,80053,noah.scott50@example.com,+1-670-555-9571
+PAT-00466,Zara Green,Electrocardiogram (ECG) Complete,93000,zara.green466@example.com,+1-477-555-2144
+PAT-00268,Nisha Gupta,CT Abdomen and Pelvis w/ Contrast,74177,nisha.gupta268@example.com,+1-305-555-1405
+PAT-00117,Maya Lopez,CT Abdomen and Pelvis w/ Contrast,74177,maya.lopez117@example.com,361.555.6773
+PAT-00207,Diya Harris,Therapeutic Exercise (15 min),97110,diya.harris207@example.com,+1-863-555-9098
+PAT-00273,Priya Clark,Electrocardiogram (ECG) Complete,93000,priya.clark273@example.com,+1-745-555-8159
+PAT-00113,Grace Anderson,Office Visit - New Patient (Low),99203,grace.anderson113@example.com,+1-805-555-5583
+PAT-00241,Aisha Joshi,Complete Blood Count (CBC) w/ Diff,85025,aisha.joshi241@example.com,na
+PAT-00177,Henry Lewis,Electrocardiogram (ECG) Complete,93000,henry.lewis177@example.com,+1-471-555-7136
+PAT-00365,Zara Baker,Chest X-Ray (2 Views),71046,zara.baker365_at_example.com,+1-704-555-5826
+PAT-00327,Hannah Khan,Chest X-Ray (2 Views),71046,hannah.khan327@example.com,+1-795-555-1845
+PAT-00160,Isaac Smith,Chest X-Ray (2 Views),71046,isaac.smith160@example.com,+1-664-555-2145
+PAT-00110,Noah Clark,Emergency Dept Visit (Moderate),99283,noah.clark110@example.com,none
+PAT-00443,Sana Brown,Therapeutic Exercise (15 min),97110,sana.brown443@example.com,+1-442-555-4618
+PAT-184,Rohan Davis,Comprehensive Metabolic Panel,80053,rohan.davis185@example.com,+1-929-555-7677
+PAT-00334,Ethan Thompson,Office Visit - Established Patient (Moderate),99214,ethan.thompson334@example.com,+1-201-555-2344
+PAT-00187,Sofia Khan,Therapeutic Exercise (15 min),97110,sofia.khan187@example.com,+1-588-555-4527
+PAT-00257,Amira Thomas,Hemoglobin A1c Test,83036,amira.thomas257@example.com,+1-807-555-2664
+PAT-00303,Ananya Lewis,Comprehensive Metabolic Panel,80053,ananya.lewis303@example.com,+1-431-555-5161
+PAT-00328,Noah Martin,CT Abdomen and Pelvis w/ Contrast,74177,noah.martin328@example.com,+1-791-555-4197
+PAT-00116,Julian Mehta,Knee Arthroscopy w/ Meniscectomy,29881,julian.mehta116@example.com,+1-878-555-1290
+PAT-00125,Chloe King,MRI Brain w/ & w/o Contrast,70553,none,+1-658-555-5133
+PAT-00118,Ethan Patel,Knee Arthroscopy w/ Meniscectomy,29881,ethan.patel118@example.com,+1-493-555-4000
+PAT-00443,Sana Brown,Therapeutic Exercise (15 min),97110,sana.brown443@example.com,+1-442-555-4618
+PAT-00025,Riya Garcia,CT Abdomen and Pelvis w/ Contrast,74177,riya.garcia25@example.com,+1-421-555-7176
+PAT-00191,Vikram Green,Colonoscopy - Diagnostic,45378,@example.com,+1-907-555-3225
+PAT-00370,na,Chest X-Ray (2 Views),71046,zara.scott370@example.com,+1-650-555-3044
+PAT-00384,Liam Nair,Colonoscopy - Diagnostic,45378,liam.nair384@example.com,+1-509-555-5685
+PAT-00073,Oliver Adams,CT Abdomen and Pelvis w/ Contrast,74177,oliver.adams73@example.com,+1-542-555-6356
+,Arjun White,Knee Arthroscopy w/ Meniscectomy,29881,arjun.white231@example.com,+1-215-555-2158
+PAT-00378,Riya Scott,N/A,93000,riya.scott378@example.com,+1-667-555-2591
+PAT-00392,Julian Wright,Emergency Dept Visit (Moderate),99283,julian.wright392@example.com,+1-449-555-6736
+PAT-00174,Aisha Wilson,Office Visit - Established Patient (Low),99213,N/A,+1-919-555-5097
+PAT-00451,Layla Harris,Office Visit - Established Patient (Low),99213,layla.harris451@example.com,+1-360-555-4629
+PAT-00048,Chloe White,Rapid Strep A Test,87880,chloe.white48@example.com,+1-786-555-7269
+PAT-00058,Amira White,Colonoscopy - Diagnostic,45378,amira.white58@example.com,+1-272-555-4247
+PAT-00404,Maya Das,Comprehensive Metabolic Panel,80053,maya.das404@example.com,+1-607-555-5032
+PAT-00448,Arjun Gupta,Knee Arthroscopy w/ Meniscectomy,29881,arjun.gupta448@example.com,+1-642-555-4087
+PAT-00214,Noah Khan,Complete Blood Count (CBC) w/ Diff,85025,noah.khan214@example.com,+1-314-555-6637
+PAT-00162,Samuel Smith,Office Visit - New Patient (Low),99203,samuel.smith162@example.com,+1-215-555-4540
+PAT-00189,Elena Das,Knee Arthroscopy w/ Meniscectomy,29881,elena.das189@example.com,7355556187
+PAT-00270,Owen Anderson,Comprehensive Metabolic Panel,80053,owen.anderson270@example.com,+1-779-555-8816
+PAT-00325,Hannah Hall,Emergency Dept Visit (Moderate),99283,hannah.hall325@example.com,+1-200-555-1779
+PAT-00212,Leo Jackson,Immunization Administration,90471,leo.jackson212@example.com,+1-371-555-4781
+PAT-00436,Ethan Martin,CT Abdomen and Pelvis w/ Contrast,74177,ethan.martin436@example.com,+1-769-555-3761
+PAT-00411,Nisha Hall,Knee Arthroscopy w/ Meniscectomy,29881,nisha.hall411@example.com,+1-592-555-2818
+PAT-00183,Diya Walker,Abdominal Ultrasound Complete,76700,diya.walker183@example.com,+1-523-555-6382
+PAT-00006,Chloe Nair,Rapid Strep A Test,87880,chloe.nair6@example.com,+1-876-555-3932
+PAT-00225,Riya Mehta,CT Abdomen and Pelvis w/ Contrast,74177,riya.mehta225@example.com,4805554765
+PAT-00364,ARJUN BAKER,Therapeutic Exercise (15 min),97110,arjun.baker364@example.com,8325559133
+PAT-00211,Henry Moore,CT Abdomen and Pelvis w/ Contrast,74177,henry.moore211@example.com,+1-890-555-5416
+PAT-00017,Lucas Wright,Immunization Administration,90471,lucas.wright17@example.com,+1-555-ABC-1234
+PAT-00381,Leo Sharma,Electrocardiogram (ECG) Complete,NULL,leo.sharma381@example.com,+1-509-555-5068
+PAT-00016,Ananya Harris,Office Visit - Established Patient (Low),99213,ananya.harris16_at_example.com,+1-590-555-6401
+PAT-00372,Vikram Patel,Collection of Venous Blood,36415,vikram.patel372@example.com,+1-238-555-2223
+PAT-00447,Zara Green,Colonoscopy - Diagnostic,45378,zara.green447@example.com,+1-771-555-4354
+PAT-21,Julian Nair,Complete Blood Count (CBC) w/ Diff,85025,julian.nair22@example.com,+1-774-555-6228
+PAT-00341,Aisha Miller,Colonoscopy - Diagnostic,45378,aisha.miller341@example.com,+1-420-555-7850
+PAT-00423,Hannah Moore,Immunization Administration,90471,hannah.moore423@example.com,+1-600-555-3216
+PAT-00446,Tara Young,Hemoglobin A1c Test,83036,tara.young446@example.com,+1-877-555-1432
+PAT-00215,Rohan Martin,Comprehensive Metabolic Panel,80053,rohan.martin215@example.com,+1-451-555-1880
+PAT-00030,Chloe Reddy,Immunization Administration,90471,chloe.reddy30@example.com,+1-503-555-8178
+PAT-00387,Amira Iyer,Hemoglobin A1c Test,83036,amira.iyer387@example.com,+1-214-555-3111
+PAT-00045,Grace Lewis,Electrocardiogram (ECG) Complete,93000,grace.lewis45@example.com,+1-471-555-8550
+PAT-00407,Caleb Johnson,Immunization Administration,90471,caleb.johnson407@example.com,+1-410-555-7094
+PAT-00416,Liam White,Therapeutic Exercise (15 min),97110,liam.white416@example.com,+1-814-555-7741
+PAT-00197,Arjun Miller,Emergency Dept Visit (Moderate),99283,arjun.miller197@example.com,(961) 555-7366
+PAT-00429,Noah Smith,Collection of Venous Blood,00000,noah.smith429@example.com,+1-348-555-5397
+PAT-00330,Sofia Baker,Office Visit - Established Patient (Moderate),99214,sofia.baker330@example.com,+1-943-555-1052
+PAT-00033,Lucas Jackson,Knee Arthroscopy w/ Meniscectomy,29881,lucas.jackson33@example.com,+1-497-555-7706
+PAT-00112,Isaac Reddy,Abdominal Ultrasound Complete,76700,isaac.reddy112@example.com,+1-308-555-5694
+PAT-00332,Layla Mehta,Abdominal Ultrasound Complete,76700,N/A,+1-429-555-7885
+PAT-00280,Caleb Miller,Comprehensive Metabolic Panel,80053,caleb.miller280@example.com,+1-345-555-7685
+PAT-00450,Diya Wilson,Hemoglobin A1c Test,83036,diya.wilson450@example.com,+1-583-555-9798
+PAT-00387,Amira Iyer,Hemoglobin A1c Test,83036,amira.iyer387@example.com,+1-214-555-3111
+PAT-00389,Maya Lewis,Abdominal Ultrasound Complete,76700,maya.lewis389@example.com,+1-893-555-3821
+PAT-00292,Amira Moore,Emergency Dept Visit (Moderate),99283,amira.moore292@example.com,+1-452-555-8742
+PAT-00399,Chloe Garcia,Electrocardiogram (ECG) Complete,93000,chloe.garcia399@example.com,+1-639-555-2544
+PAT-00193,Kavya Iyer,MRI Brain w/ & w/o Contrast,70553,kavya.iyer193@example.com,+1-748-555-8318
+PAT-00298,Arjun White,Therapeutic Exercise (15 min),97110,arjun.white298@example.com,999999999999999
+PAT-00398,Chloe Jackson,none,29881,chloe.jackson398@example.com,+1-394-555-8479
+PAT-00301,,Therapeutic Exercise (15 min),97110,diya.lopez301@example.com,+1-712-555-2801
+PAT-00182,Sana Anderson,Hemoglobin A1c Test,83036,sana.anderson182@example.com,999999999999999
+PAT-00305,Henry Young,Complete Blood Count (CBC) w/ Diff,85025,henry.young305@example.com,+1-591-555-8251
+PAT-00108,Amira Harris#123,Comprehensive Metabolic Panel,80053,amira.harris108@example.com,+1-417-555-8246
+PAT-00269,Zara Davis,Comprehensive Metabolic Panel,80053,zara.davis269@example.com,+1-923-555-5660
+PAT-00288,Leo Clark,Colonoscopy - Diagnostic,45378,leo.clark288@example.com,+1-913-555-2041
+PAT-00409,Diya Martin,Office Visit - Established Patient (Low),NULL,diya.martin409@example.com,+1-963-555-8323
+PAT-00134,none,Collection of Venous Blood,36415,zara.nair134@example.com,+1-925-555-6087
+PAT-00218,Rohan White,Therapeutic Exercise (15 min),97110,rohan.white218@example.com,+1-952-555-3929
+PAT-00248,Samuel Gupta,Therapeutic Exercise (15 min),97110,samuel.gupta248@example.com,+1-968-555-5015
+PAT-00302,Caleb Adams,UNKNOWN_PROC,71046,caleb.adams302@example.com,+1-259-555-9656
+PAT-00308,Leo Patel,Office Visit - Established Patient (Low),99213,leo.patel308@example.com,+1-905-555-3174
+PAT-00353,Chloe Das,Complete Blood Count (CBC) w/ Diff,85025,chloe.das353@example.com,+1-873-555-1093
+PAT-00087,Vikram Reddy,Electrocardiogram (ECG) Complete,93000,  VIKRAM.REDDY87@EXAMPLE.COM ,+1-902-555-5202
+PAT-00459,Aisha Thomas,Therapeutic Exercise (15 min),97110,aisha.thomas459@example.com,+1-722-555-5171
+PAT-00403,Ethan Baker,Comprehensive Metabolic Panel,80053,ethan.baker403@example.com,+1-881-555-5298
+PAT-00258,Vikram Green,Chest X-Ray (2 Views),71046,vikram.green258@example.com,999999999999999
+PAT-00260,Maya Wright,Rapid Strep A Test,87880,maya.wright260@example.com,+1-487-555-1288
+PAT-00329,Elena Thomas,Knee Arthroscopy w/ Meniscectomy,29881,elena.thomas329@example.com,902.555.7592
+PAT-00367,Aarav Adams,MRI Brain w/ & w/o Contrast,70553,aarav.adams367@example.com,+1-242-555-1002
+PAT-00319,Chloe Baker,Therapeutic Exercise (15 min),97110,chloe.baker319@example.com,+1-908-555-4063
+PAT-00038,Grace Patel,Emergency Dept Visit (Moderate),99283,grace.patel38@example.com,+1-713-555-9712
+PAT-00068,Oliver Davis,Rapid Strep A Test,87880,oliver.davis68@example.com,-
+PAT-00141,  OLIVER ADAMS  ,Colonoscopy - Diagnostic,45378,oliver.adams141@example.com,+1-770-555-3894
+PAT-00064,,Complete Blood Count (CBC) w/ Diff,85025,diya.walker64@example.com,+1-514-555-3942
+PAT-00164,Sana Iyer,Office Visit - Established Patient (Low),99213,sana.iyer164@example.com,+1-421-555-1731
+PAT-00157,Daniel Harris,Knee Arthroscopy w/ Meniscectomy,29881,daniel.harris157@example.com,+1-960-555-7289
+PAT-00044,Layla Das,MRI Brain w/ & w/o Contrast,93000,layla.das44@example.com,+1-398-555-2640
+NULL,Kavya Jackson,Complete Blood Count (CBC) w/ Diff,85025,kavya.jackson97@example.com,+1-663-555-1913
+PAT-00170,Liam Thompson,Colonoscopy - Diagnostic,45378,liam.thompson170@example.com,+1-749-555-4291
+PAT-00373,Sofia Lewis,Electrocardiogram (ECG) Complete,93000,sofia.lewis373@example.com,+1-232-555-7533
+PAT-00461,Lucas Mehta,Chest X-Ray (2 Views),71046,  LUCAS.MEHTA461@EXAMPLE.COM ,+1-748-555-7219
+PAT-00366,Oliver Hall,Abdominal Ultrasound Complete,76700,oliver.hall366@example.com,+1-596-555-2921
+PAT-00226,LAYLA MILLER,UNKNOWN_PROC,80053,layla.miller226@example.com,8265552907
+PAT-00018,Chloe Hall,Collection of Venous Blood,36415,chloe.hall18@example.com,+1-758-555-7620
+PAT-00291,Aarav Martin,Abdominal Ultrasound Complete,76700,aarav.martin291@example.com,+1-528-555-4193
+PAT-00338,Lucas Jackson,N/A,90471,lucas.jackson338@example.com,+1-407-555-8343
+PAT-00465,N/A,Hemoglobin A1c Test,83036,aisha.hall465@example.com,+1-787-555-8968
+PAT-00020,David Nair,Knee Arthroscopy w/ Meniscectomy,9921,david.nair20@example.com,+1-327-555-2580
+PAT-00396,Hannah Anderson,-,99214,hannah.anderson396@example.com,+1-316-555-3989
+PAT-00088,Oliver Wright,Hemoglobin A1c Test,83036,oliver.wright88@example.com,+1-756-555-2265
+PAT-424,Meera Hall,Electrocardiogram (ECG) Complete,93000,meera.hall425@example.com,+1-751-555-6695
+PAT-00009,Amira Das,Office Visit - Established Patient (Low),99213,amira.das9@example.com,none
+PAT-00274,Tara Nair,Complete Blood Count (CBC) w/ Diff,85025,tara.nair274@example.com,+1-782-555-8003
+PAT-00011,Arjun Adams,Rapid Strep A Test,87880,arjun.adams11@example.com,+1-252-555-6857
+PAT-00452,Sofia Mehta,Colonoscopy - Diagnostic,45378,sofia.mehta452@example.com,+1-440-555-2649
+PAT-00228,Caleb Thomas,MRI Brain w/ & w/o Contrast,70553,caleb.thomas228@example.com,+1-731-555-1613
+PAT-00434,Sofia Young,Office Visit - Established Patient (Low),99213,sofia.young434@example.com,999999999999999
+PAT-00152,Aarav Moore,Immunization Administration,9921,aarav.moore152@example.com,+1-520-555-4881
+PAT-00368,Noah Baker,Office Visit - Established Patient (Low),99213,noah.baker368@example.com,+1-253-555-7968
+PAT-00144,Meera Smith,Office Visit - New Patient (Low),99203,meera.smith144@example.com,+1-746-555-6235
+PAT-00055,Sofia Thompson,Hemoglobin A1c Test,83036,sofia.thompson55@example.com,+1-435-555-5786
+PAT-00395,,Office Visit - Established Patient (Low),99213,isaac.joshi395@example.com,+1-716-555-9592
+PAT-00464,  KABIR BROWN  ,Office Visit - Established Patient (Moderate),99214,kabir.brown464@example.com,+1-620-555-7654
+PAT-00421,Mr. Layla Smith!,Knee Arthroscopy w/ Meniscectomy,29881,layla.smith421@example.com,+1-670-555-4437
+PAT-00146,Ethan Das,MRI Brain w/ & w/o Contrast,70553,ethan.das146@example.com,+1-233-555-6622
+PAT-00294,Oliver Sharma,Office Visit - New Patient (Low),99203,oliver.sharma294@example.com,+1-796-555-9401
+PAT-00154,Lucas Miller#123,Chest X-Ray (2 Views),71046,lucas.miller154@example.com,+1-494-555-1443
+PAT-00359,Amira Scott,Office Visit - New Patient (Low),99203,amira.scott359@example.com,(990) 555-7307
+PAT-00230,Ethan Das,OFFICE VISIT - ESTABLISHED PATIENT (MODERATE),99214,ethan.das230@example.com,+1-378-555-1512
+PAT-00457,Sofia Iyer,Collection of Venous Blood,36415,sofia.iyer457@example.com,+1-611-555-8223
+PAT-00344,Kabir Brown,MRI Brain w/ & w/o Contrast,70553,kabir.brown344@example.com,+1-251-555-5845
+PAT-00261,Layla Patel,Immunization Administration,,layla.patel261@example.com,+1-971-555-3088
+PAT-00005,Tara Baker,Complete Blood Count (CBC) w/ Diff,85025,tara.baker5@example.com,+1-582-555-7358
+PAT-00130,  OWEN PATEL  ,CT Abdomen and Pelvis w/ Contrast,74177,owen.patel130@example.com,+1-942-555-7546
+PAT-00418,Hannah Verma,Office Visit - New Patient (Low),99203,hannah.verma418@example.com,+1-254-555-2625
+PAT-00331,leo   sharma,Knee Arthroscopy w/ Meniscectomy,29881,leo.sharma331@example.com,+1-658-555-5239
+PAT-00197,Arjun Miller,Emergency Dept Visit (Moderate),99283,arjun.miller197@example.com,(961) 555-7366
+PAT-00049,Elena Young,Therapeutic Exercise (15 min),97110,elena.young49@example.com,+1-880-555-3776
+PAT-00251,Kavya Baker,Knee Arthroscopy w/ Meniscectomy,29881,N/A,+1-978-555-5769
+PAT-00140,Chloe Wright,Knee Arthroscopy w/ Meniscectomy,29881,chloe.wright140@example.com,+1-935-555-8802
+PAT-00449,Zara Patel,Hemoglobin A1c Test,83036,zara.patel449@example.com,+1-579-555-2482
+PAT-00346,Zara Lewis,Electrocardiogram (ECG) Complete,93000,zara.lewis346@example.com,+1-600-555-2580
+PAT-00147,Meera Mehta,Electrocardiogram (ECG) Complete,93000,meera.mehta147@example.com,+1-241-555-3876
+PAT-00227,ISAAC ALLEN,Collection of Venous Blood,36415,isaac.allen227@example.com,9105555603
+PAT-00070,Maya Harris,Electrocardiogram (ECG) Complete,93000,maya.harris70@example.com,+1-335-555-1184
+PAT-00075,Aisha Nair,Office Visit - Established Patient (Low),99213,aisha.nair75@example.com,+1-982-555-5731
+PAT-00326,Diya Lewis,Collection of Venous Blood,36415,diya.lewis326@example.com,+1-445-555-5916
+PAT-00469,Ananya Joshi,Comprehensive Metabolic Panel,80053,ananya.joshi469@example.com,+1-791-555-6685
+PAT-00151,Lucas Johnson,Collection of Venous Blood,36415,lucas.johnson151@example.com,+1-897-555-2615
+PAT-00393,Grace Patel,EMERGENCY DEPT VISIT (MODERATE),99283,grace.patel393@example.com,+1-497-555-4733
+PAT-00277,Noah Lewis,Comprehensive Metabolic Panel,80053,noah.lewis277@example.com,+1-724-555-5789
+PAT-00069,Leo Baker,Office Visit - Established Patient (Moderate),99214,leo.baker69@example.com,+1-798-555-7496
+PAT-00263,Lucas Clark,Hemoglobin A1c Test,83036,lucas.clark263@example.com,+1-786-555-3976
+PAT-00315,Samuel Khan,Knee Arthroscopy w/ Meniscectomy,29881,samuel.khan315@example.com,+1-734-555-2730
+PAT-00037,Daniel Joshi,Comprehensive Metabolic Panel,80053,daniel.joshi37@example.com,+1-618-555-6661
+PAT-00063,  TARA ADAMS  ,Electrocardiogram (ECG) Complete,93000,tara.adams63@example.com,+1-548-555-1865
+PAT-00376,Kavya Jackson,Office Visit - Established Patient (Low),99213,kavya.jackson376@example.com,+1-262-555-6502
+PAT-00441,Samuel Lopez,CT Abdomen and Pelvis w/ Contrast,74177,samuel.lopez441@example.com,+1-596-555-1414
+PAT-00161,Henry Das,Chest X-Ray (2 Views),71046,henry.das161@example.com,+1-858-555-6820
+PAT-00078,Nisha Jackson,Electrocardiogram (ECG) Complete,93000,NULL,+1-780-555-2539
+PAT-00296,Sana Smith,Office Visit - Established Patient (Moderate),99214,sana.smith296@example.com,999999999999999
+PAT-00201,Mateo Adams,Complete Blood Count (CBC) w/ Diff,85025,mateo.adams201@example.com,(454) 555-4643
+PAT-00390,SAMUEL CLARK,Immunization Administration,90471,samuel.clark390@example.com,3655557693
+PAT-00176,Mateo Harris,Collection of Venous Blood,36415,mateo.harris176@example.com,+1-529-555-7445
+PAT-00002,Mateo Reddy,Chest X-Ray (2 Views),71046,mateo.reddy2@example.com,0000000000
+PAT-00121,Rohan Brown,Office Visit - New Patient (Low),99203,rohan.brown121@example.com,221 555 8304
+PAT-00056,,Office Visit - Established Patient (Moderate),99214,oliver.hall56@example.com,+1-912-555-7843
+PAT-00054,Lucas Baker,Office Visit - Established Patient (Moderate),99214,lucas.baker54@example.com,+1-606-555-1592
+PAT-00081,Riya Walker,Chest X-Ray (2 Views),71046,riya.walker81@example.com,+1-203-555-1583
+pat_61,Rohan Davis,Colonoscopy - Diagnostic,45378,rohan.davis62@example.com,+1-934-555-4793
+PAT-00089,Nisha Reddy,Hemoglobin A1c Test,83036,@example.com,+1-432-555-7897
+PAT-00105,Aisha Jackson,CT Abdomen and Pelvis w/ Contrast,74177,aisha.jackson105@example.com,+1-929-555-6650
+PAT-00217,  OLIVER PATEL  ,CT Abdomen and Pelvis w/ Contrast,74177,oliver.patel217@example.com,9315552676
+PAT-00262,Tara Scott,Collection of Venous Blood,36415,tara.scott262@example.com,+1-774-555-2476
+PAT-00317,Ananya Miller,Colonoscopy - Diagnostic,45378,ananya.miller317@example.com,+1-903-555-2676
+PAT-00462,Aisha Allen,Hemoglobin A1c Test,83036,aisha.allen462@example.com,+1-906-555-3557
+PAT-00355,Henry Nair,MRI BRAIN W/ & W/O CONTRAST,70553,henry.nair355@example.com,+1-389-555-1422
+PAT-00208,AARAV YOUNG,Office Visit - Established Patient (Low),99213,aarav.young208@example.com,2905554063
+PAT-00343,Hannah Gupta,Complete Blood Count (CBC) w/ Diff,85025,hannah.gupta343@example..com,+1-466-555-3854
+PAT-00400,Arjun Iyer,Colonoscopy - Diagnostic,45378,arjun.iyer400@example.com,(245) 555-9740
+PAT-00171,Julian Jackson,Electrocardiogram (ECG) Complete,93000,julian.jackson171@example.com,+1-724-555-5162
+PAT-00284,none,Office Visit - Established Patient (Moderate),99214,meera.scott284@example.com,+1-890-555-4583
+PAT-00123,  ZARA SMITH  ,Office Visit - New Patient (Low),99203,zara.smith123@example.com,+1-456-555-8757
+PAT-00323,Kavya Anderson,Immunization Administration,90471,kavya.anderson323@example.com,+1-920-555-8301
+PAT-00299,Liam Mehta,Office Visit - New Patient (Low),99203,liam.mehta299@example.com,999999999999999
+PAT-00227,Isaac Allen,Collection of Venous Blood,36415,isaac.allen227@example.com,+1-626-555-4220
+PAT-00090,Grace Wright,Abdominal Ultrasound Complete,76700,grace.wright90@example.com,6905556382
+PAT-00287,Rohan Davis,Chest X-Ray (2 Views),71046,rohan.davis287@example.com,+1-864-555-4675
+PAT-00196,Aarav Clark,Knee Arthroscopy w/ Meniscectomy,29881,aarav.clark196@example.com,+1-521-555-1980
+PAT-00024,Elena Johnson,Hemoglobin A1c Test,83036,elena.johnson24@example.com,+1-494-555-1182
+PAT-00383,Kavya Rao,CT Abdomen and Pelvis w/ Contrast,74177,kavya.rao383@example.com,6085557165
+PAT-00188,Daniel Hall,CT Abdomen and Pelvis w/ Contrast,74177,daniel.hall188@example.com,+1-717-555-1113
+PAT-00107,Liam Thomas,Collection of Venous Blood,36415,liam.thomas107@example.com,+1-533-555-2678
+PAT-00027,Layla Scott,Office Visit - New Patient (Low),99203,layla.scott27@example.com,+1-385-555-1615
+PAT-00226,Layla Miller,UNKNOWN_PROC,80053,layla.miller226@example.com,+1-419-555-8014
+PAT-00437,Chloe Verma,  electrocardiogram (ecg) complete ,93000,chloe.verma437@example.com,+1-944-555-2574
+PAT-00240,Nisha Rao,Rapid Strep A Test,87880,nisha.rao240@example.com,+1-313-555-5422
+PAT-00237,Noah Gupta,Electrocardiogram (ECG) Complete,93000,noah.gupta237@example.com,+1-905-555-6095
+PAT-00010,Layla Scott,Office Visit - New Patient (Low),99203,layla.scott10@example.com,+1-673-555-9497
+PAT-00408,Henry Allen,Emergency Dept Visit (Moderate),99283,henry.allen408@example.com,+1-289-555-3809
+PAT-00342,Daniel Hall,Hemoglobin A1c Test,83036,daniel.hall342@example.com,+1-501-555-5923
+PAT-00297,Oliver Verma,Immunization Administration,90471,oliver.verma297@example.com,+1-536-555-1597
+PAT-00149,Samuel Clark,Colonoscopy - Diagnostic,45378,samuel.clark149@example.com,0000000000
+PAT-00122,Hannah Jackson,Electrocardiogram (ECG) Complete,93000,hannah.jackson122@example.com,+1-971-555-5491
+PAT-00254,Isaac Jackson,Colonoscopy - Diagnostic,45378,isaac.jackson254@example.com,+1-335-555-3532
+PAT-00267,Nora Patel,Office Visit - New Patient (Low),99203,nora.patel267@example.com,+1-665-555-7040
+PAT-00310,Meera Clark,Colonoscopy - Diagnostic,45378,meera.clark310@example.com,+1-434-555-2101
+PAT-00307,Sofia Moore,Comprehensive Metabolic Panel,80053,sofia.moore307@example.com,+1-861-555-3096
+PAT-00266,Hannah King,Immunization Administration,90471,hannah.king266@example.com,+1-995-555-9514
+PAT-00275,  HANNAH BROWN  ,Office Visit - New Patient (Low),99203,hannah.brown275@example.com,+1-270-555-6430
+PAT-00265,Isaac Brown,Therapeutic Exercise (15 min),97110,isaac.brown265@example.com,+1-307-555-8108
+PAT-00102,Diya Rao,Collection of Venous Blood,36415,diya.rao102@example.com,+1-978-555-2154
