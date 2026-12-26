@@ -9,7 +9,7 @@ USE CATALOG workspace;
 
 -- 1. Create Medallion schemas (layers)
 CREATE SCHEMA IF NOT EXISTS workspace.bronze
-  COMMENT 'Raw immutable data as received from source systems';
+  COMMENT 'Raw immutable data as received from source systems11';
 
 CREATE SCHEMA IF NOT EXISTS workspace.silver
   COMMENT 'Cleaned, deduplicated, validated, and conformed data';
